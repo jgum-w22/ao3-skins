@@ -1,0 +1,77 @@
+html, body {
+    background-color: #32381D;
+}
+#outer,
+#outer.wrapper {
+    background-color: #32381D;
+}
+#header {
+    background-color: #3C422A;
+    background-image: url('https://pw4kcdn-gvcydfg3b6hng4f7.z02.azurefd.net/media/8685/Small_baby-opossum.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 18.4em;
+    width: 100%
+}
+#header span {
+    color: #bcc893;
+    text-shadow: -1px -1px 1px rgba(255,255,255,.1), 1px 1px 1px rgba(0,0,0,.5), 5px 5px 3px rgba(52,69,65,0.3);
+}
+h1.heading {
+    box-sizing: border-box;
+    height: 16em
+}
+#header span, #greeting a.dropdown-toggle, #greeting a, ul.menu.dropdown-menu li, #header a, #header ul.navigation.actions li a {
+    background: transparent;
+    color: #bcc893;
+    text-shadow: 0px 3px 2px rgba(10, 35, 43, 0.35);
+}
+#header .menu, #small_login, #header a:visited, ul.menu.dropdown-menu li {
+    color: #bcc893;
+    text-shadow: 0px 3px 2px rgba(21,69,84,0.35);
+    background: #11362d;
+    box-shadow: inset 9px -6px 18px 14px rgba(27,44,53,0.65);
+    border-radius: 5px;
+}
+a.dropdown-toggle:hover, #header .dropdown:hover a,#header ul.navigation.actions li a {
+    background: #11362d;
+    box-shadow: inset 9px -6px 18px 14px rgba(27,44,53,0.65);
+}
+#header .actions a, #greeting a.dropdown-toggle {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}    
+#greeting a.dropdown-toggle:hover, #header .user a :hover, #header ul.navigation.actions li a:hover {
+    color: #031f10; 
+    text-shadow: 2px 1px 1px #7cf1d43f;
+    font-weight: 700;
+}
+#header .primary a, #header a .dropdown-toggle, ul .menu.dropdown-menu li a {
+    color:#bcc893;
+}
+#header .primary {
+    background:  url('https://www.elitetreecare.com/wp-content/uploads/2019/10/autum-leaves-540x540.jpg');
+    background-color:#2A4240;
+    background-blend-mode: multiply;
+    box-shadow: inset 0px 0px 19px 5px rgba(188,200,147,0.45);
+    color:#bcc893;
+    padding: 0.6em 0em;
+    
+}
+ul.primary {
+    border-bottom: #bcc893 0.1em solid;
+    border-top: #bcc893 0.1em solid;
+    box-sizing: border-box;
+}
+
+
+#main.region {
+    background-color: #3C422A;
+    position: relative;
+    top: 0.15em
+}
+#workskin {
+    background-color: #3C422A;
+}
+
