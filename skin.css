@@ -1,9 +1,9 @@
 html, body {
-    background-color: #32381D;
+    background-color: #3C422A;
 }
 #outer,
 #outer.wrapper {
-    background-color: #32381D;
+    background-color: #222615;
 }
 #header {
     background-color: #3C422A;
@@ -33,7 +33,7 @@ h1.heading {
     box-shadow: inset 9px -6px 18px 14px rgba(27,44,53,0.65);
     border-radius: 5px;
 }
-a.dropdown-toggle:hover, #header .dropdown:hover a,#header ul.navigation.actions li a {
+a.dropdown-toggle:hover, #header .dropdown:hover a, #header ul.navigation.actions li a {
     background: #11362d;
     box-shadow: inset 9px -6px 18px 14px rgba(27,44,53,0.65);
 }
@@ -43,12 +43,12 @@ a.dropdown-toggle:hover, #header .dropdown:hover a,#header ul.navigation.actions
     box-shadow: none !important;
 }    
 #greeting a.dropdown-toggle:hover, #header .user a :hover, #header ul.navigation.actions li a:hover {
-    color: #031f10; 
-    text-shadow: 2px 1px 1px #7cf1d43f;
-    font-weight: 700;
+    color: #031f10 !important; 
+    text-shadow: 2px 1px 1px #7cf1d43f !important;
+    font-weight: 700 !important;
 }
-#header .primary a, #header a .dropdown-toggle, ul .menu.dropdown-menu li a {
-    color:#bcc893;
+#header .primary a, #header a .dropdown-toggle, ul.menu.dropdown-menu li a {
+    color:#bcc893 !important;
 }
 #header .primary {
     background:  url('https://www.elitetreecare.com/wp-content/uploads/2019/10/autum-leaves-540x540.jpg');
@@ -57,7 +57,29 @@ a.dropdown-toggle:hover, #header .dropdown:hover a,#header ul.navigation.actions
     box-shadow: inset 0px 0px 19px 5px rgba(188,200,147,0.45);
     color:#bcc893;
     padding: 0.6em 0em;
-    
+    position: relative;
+    z-index: 10;
+}
+input#site_search.text {
+    background: #becac9;
+    box-shadow: inset 11px 9px 13px 0px rgba(3,31,16,0.7);
+}
+/*buttons*/
+input.button, #main .actions a, #main .actions li input[type="submit"], p.submit.actions input, button.collapsed, button[type="submit"] {
+    background: #becac9;
+    box-shadow: inset 9px -11px 13px 0px rgba(3,31,16,0.7);
+    color: #202726;
+}
+/*buttons hovering*/
+input.button:hover, #main .actions a:hover, #main .actions li input[type="submit"]:hover, p.submit.actions input:hover, button.collapsed:hover, button[type="submit"]:hover {
+    background: #becac9;
+    color: #6EB890;
+    box-shadow: inset 4px 2px 43px 0px rgba(3,31,16,0.7);
+}
+span.current {
+    background: #becac9;
+    color: #202726;
+    box-shadow: inset 4px 2px 15px 0px rgba(3,31,16,0.7);
 }
 ul.primary {
     border-bottom: #bcc893 0.1em solid;
@@ -69,9 +91,53 @@ ul.primary {
 #main.region {
     background-color: #3C422A;
     position: relative;
-    top: 0.15em
+    top: 0.15em;
+}
+/*main opossum bg*/
+#main.chapters-show.region, #main.chapters-show.region {
+    background: url('https://raw.githubusercontent.com/jgum-w22/ao3-skins/refs/heads/main/opossum_for_bg_workskin.jpg');
+    background-color: #3C422A;
+    background-blend-mode: multiply;
+    background-position: center;
+    background-repeat: repeat;
+    background-size: 15em;
+    padding-left: 3.5em;
+    padding-right: 3.5em;
 }
 #workskin {
-    background-color: #3C422A;
+    background-color: #222615;
+    color:#bcc893;
+    padding-left: 1em;
+    padding-right: 1em;
+    position: relative;
+    z-index: 19;
+}
+/*fic info area shi*/
+dl.work.meta.group, dd a:link, a.tag {
+    background: #3C422A;
+    color:#bcc893;
+    position: relative;
+    z-index: 20;
+}
+dd a:hover, a.tag:hover {
+    color: #031f10 !important; 
+    text-shadow: 2px 1px 1px #7cf1d43f !important;
+    font-weight: 700 !important;
+    background-color: #59a97f;
+}
+dl.work.meta.group, dl.meta {
+    color:#59a97f;
+    border-color: #becac9;
 }
 
+
+h2.heading {
+    color: #bcc893;
+}
+#dashboard.current, span.current {
+    background: #acd3a8 !important;
+    color: #202726 !important;
+}
+.flash {
+
+}
